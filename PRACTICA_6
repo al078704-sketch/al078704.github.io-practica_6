@@ -1,0 +1,7 @@
+def calcular_humedad(peso_humedo, peso_seco):
+    """
+    Fórmula:
+    Humedad = (Peso húmedo - Peso seco) / Peso seco * 100%
+    """
+    humedad = (peso_humedo - peso_seco) / peso_seco * 100
+    return humedad
